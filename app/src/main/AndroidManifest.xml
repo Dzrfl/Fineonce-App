@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:background="@drawable/bg_page"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Fineonce">
+        <activity
+            android:name=".profil.ProfilFragment"
+            android:exported="false" />
+        <activity
+            android:name=".statistika.StatistikFragment"
+            android:exported="false" />
+        <activity
+            android:name=".transaksi.TransaksiFragment"
+            android:exported="false" />
+        <activity
+            android:name=".TentangActivity"
+            android:exported="false" /> <!-- SPLASH -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- AUTH -->
+        <activity android:name=".auth.LoginActivity" />
+        <activity android:name=".auth.RegisterActivity" /> <!-- DASHBOARD -->
+        <activity android:name=".dashboard.DashboardActivity" /> <!-- TRANSAKSI -->
+        <activity android:name=".transaksi.TambahTransaksiActivity" />
+        <activity android:name=".transaksi.DaftarTransaksiActivity" />
+        <activity android:name=".transaksi.DetailTransaksiActivity" />
+        <activity android:name=".transaksi.EditTransaksiActivity" /> <!-- STATISTIK -->
+        <activity android:name=".statistik.StatistikActivity" /> <!-- PROFIL -->
+        <activity android:name=".profil.ProfilActivity" />
+        <activity android:name=".profil.EditProfileActivity" /> <!-- KATEGORI -->
+        <activity android:name=".kategori.KategoriActivity" />
+        <activity android:name=".tentang.TentangActivity" />
+    </application>
+
+</manifest>
